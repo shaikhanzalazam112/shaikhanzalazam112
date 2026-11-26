@@ -40,6 +40,65 @@ A machine learning project using TF-IDF feature extraction and Multinomial Naive
 
 ---
 
+
+---
+
+## 💻 Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🏠 Multi-Agent Smart Home System
+A Flask-based smart home simulation featuring intelligent agents, forward chaining, rule-based reasoning, and agent coordination.
+
+[View Repository](https://github.com/shaikhanzalazam112/multi-agent-smart-home)
+
+### 📧 Email & SMS Spam Detector
+A machine learning project using TF-IDF and Multinomial Naive Bayes.
+
+[View Repository](https://github.com/shaikhanzalam112/Email-SMS-Spam-Detector)
+
+### 🤖 SIGNOVA AI
+An AI-based sign language recognition project.
+
+[Add your SIGNOVA AI repository link here when available.]
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaikhanzalazam112&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaikhanzalazam112&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🌱 My Learning Journey
+
+- Strengthening Python programming skills
+- Exploring Artificial Intelligence and Machine Learning
+- Learning intelligent agent architectures
+- Building practical software projects
+- Improving problem-solving and development skills
+
+---
+
+## 🎯 My Goal
+
+To develop useful, intelligent software solutions and continuously grow as an AI and Software Developer.
+
+
+
 ## 🎯 Current Learning Interests
 
 - Artificial Intelligence
